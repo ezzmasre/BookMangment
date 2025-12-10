@@ -103,30 +103,30 @@ A comprehensive RESTful API for managing books, authors, publishers, and their r
 
 | Method | Endpoint | Description | Auth Required |
 |--------|----------|-------------|---------------|
-| POST | `/api/User/register` | Register new user | ❌ |
-| POST | `/api/User/Login` | Login and get JWT token | ❌ |
+| POST | `/api/User/register` | Register new user | ✅ |
+| POST | `/api/User/Login` | Login and get JWT token | ✅ |
 
 ### 📚 Books
 
 | Method | Endpoint | Description | Auth Required |
 |--------|----------|-------------|---------------|
-| GET | `/api/Book` | Get all books | ❌ |
-| GET | `/api/Book/{id}` | Get book by ID | ❌ |
-| POST | `/api/Book` | Create new book | ❌ |
-| PUT | `/api/Book/{id}` | Update book | ❌ |
-| DELETE | `/api/Book/{id}` | Delete book | ❌ |
-| GET | `/api/Book/search?title={title}` | Search books by title | ❌ |
-| GET | `/api/Book/publisher/{publisherId}` | Get books by publisher | ❌ |
+| GET | `/api/Book` | Get all books | ✅ |
+| GET | `/api/Book/{id}` | Get book by ID | ✅ |
+| POST | `/api/Book` | Create new book | ✅ |
+| PUT | `/api/Book/{id}` | Update book | ✅ |
+| DELETE | `/api/Book/{id}` | Delete book | ✅ |
+| GET | `/api/Book/search?title={title}` | Search books by title | ✅ |
+| GET | `/api/Book/publisher/{publisherId}` | Get books by publisher | ✅ |
 
 ### ✍️ Authors
 
 | Method | Endpoint | Description | Auth Required |
 |--------|----------|-------------|---------------|
-| GET | `/api/Author` | Get all authors | ❌ |
-| GET | `/api/Author/{id}` | Get author by ID | ❌ |
-| POST | `/api/Author` | Create new author | ❌ |
-| PUT | `/api/Author/{id}` | Update author | ❌ |
-| DELETE | `/api/Author/{id}` | Delete author | ❌ |
+| GET | `/api/Author` | Get all authors | ✅ |
+| GET | `/api/Author/{id}` | Get author by ID | ✅ |
+| POST | `/api/Author` | Create new author | ✅ |
+| PUT | `/api/Author/{id}` | Update author | ✅ |
+| DELETE | `/api/Author/{id}` | Delete author | ✅ |
 
 ### 🏢 Publishers
 
@@ -142,13 +142,13 @@ A comprehensive RESTful API for managing books, authors, publishers, and their r
 
 | Method | Endpoint | Description | Auth Required |
 |--------|----------|-------------|---------------|
-| GET | `/api/BookAuthor` | Get all book-author relationships | ❌ |
-| GET | `/api/BookAuthor/{id}` | Get relationship by ID | ❌ |
-| POST | `/api/BookAuthor` | Create book-author relationship | ❌ |
-| DELETE | `/api/BookAuthor/{id}` | Delete relationship by ID | ❌ |
-| DELETE | `/api/BookAuthor/book/{bookId}/author/{authorId}` | Delete specific relationship | ❌ |
-| GET | `/api/BookAuthor/book/{bookId}/authors` | Get all authors for a book | ❌ |
-| GET | `/api/BookAuthor/author/{authorId}/books` | Get all books by an author | ❌ |
+| GET | `/api/BookAuthor` | Get all book-author relationships | ✅ |
+| GET | `/api/BookAuthor/{id}` | Get relationship by ID | ✅ |
+| POST | `/api/BookAuthor` | Create book-author relationship | ✅ |
+| DELETE | `/api/BookAuthor/{id}` | Delete relationship by ID |✅ |
+| DELETE | `/api/BookAuthor/book/{bookId}/author/{authorId}` | Delete specific relationship | ✅ |
+| GET | `/api/BookAuthor/book/{bookId}/authors` | Get all authors for a book | ✅ |
+| GET | `/api/BookAuthor/author/{authorId}/books` | Get all books by an author | ✅ |
 
 ---
 
